@@ -1,0 +1,7 @@
+cd tabiati
+git init
+git add .
+git commit -m "الإصدار الأول"
+git branch -M main
+git remote add origin https://github.com/USERNAME/tabiati.git
+git push -u origin main
